@@ -8,7 +8,7 @@ I'm using these projects to improve my frontend development skills through hands
 
 | No. | Project | Live Demo | Technologies |
 |---|---|---|---|
-| 01 | QR Code Component | [Live Demo](YOUR_QR_CODE_LIVE_URL) | HTML, CSS |
+| 01 | QR Code Component | [Live Demo](https://girish-qr-code.netlify.app/) | HTML, CSS |
 
 ## About
 
